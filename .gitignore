@@ -1,0 +1,12 @@
+
+# Laravel
+/myproject/.env
+/myproject/.env.*
+!/myproject/.env.example
+/myproject/vendor/
+
+# React
+/myprojectfrontend/node_modules/
+/myprojectfrontend/dist/
+/myprojectfrontend/.env*
+!/myprojectfrontend/.env.example
